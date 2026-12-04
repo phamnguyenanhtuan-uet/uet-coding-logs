@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r3817auj\main.py", line 19
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 17
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xz47riev\main.py", line 19
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 17
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wsrhc93p\main.py", line 19
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 17
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ip_r23_z\main.py", line 19
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 17
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-me4kw7tv\main.py", line 19
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 17
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0l8hurkl\main.py", line 19
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 17
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j1durna8\main.py", line 19
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 17
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2vf3_541\main.py", line 19
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 17
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u9um8bnx\main.py", line 19
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 17

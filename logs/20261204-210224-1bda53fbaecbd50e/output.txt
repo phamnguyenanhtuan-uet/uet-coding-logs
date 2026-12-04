@@ -1,0 +1,27 @@
+=== #1 ===
+True
+True
+=== #2 ===
+True
+True
+=== #3 ===
+True
+True
+=== #4 ===
+True
+True
+=== #5 ===
+False
+False
+=== #6 ===
+True
+True
+=== #7 ===
+True
+True
+=== #8 ===
+False
+True
+=== #9 ===
+False
+False

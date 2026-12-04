@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-isccc8sl\main.py", line 10
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after function definition on line 7
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1ueem_2u\main.py", line 10
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after function definition on line 7
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-01eufrro\main.py", line 10
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after function definition on line 7
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ogretrqc\main.py", line 10
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after function definition on line 7
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tcg_naib\main.py", line 10
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after function definition on line 7
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lqfatoeg\main.py", line 10
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after function definition on line 7
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a3bkwnfj\main.py", line 10
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after function definition on line 7
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o8t33xnm\main.py", line 10
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after function definition on line 7
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-32hyty0a\main.py", line 10
+    word = input()
+    ^^^^
+IndentationError: expected an indented block after function definition on line 7
