@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jqi8gbh4\main.py", line 11
+    print(best_n
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jsn816ex\main.py", line 11
+    print(best_n
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wqfkur3h\main.py", line 11
+    print(best_n
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1tszzrl0\main.py", line 11
+    print(best_n
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n0jv4f4p\main.py", line 11
+    print(best_n
+         ^
+SyntaxError: '(' was never closed

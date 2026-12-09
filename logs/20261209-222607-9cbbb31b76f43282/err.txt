@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_0h0xbmj\main.py", line 2
+    count = ['positives': 0, 'negatives': 0, 'rezos': 0]
+                        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-771379w6\main.py", line 2
+    count = ['positives': 0, 'negatives': 0, 'rezos': 0]
+                        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8z3j4n3o\main.py", line 2
+    count = ['positives': 0, 'negatives': 0, 'rezos': 0]
+                        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k2eajj35\main.py", line 2
+    count = ['positives': 0, 'negatives': 0, 'rezos': 0]
+                        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tq1i81iv\main.py", line 2
+    count = ['positives': 0, 'negatives': 0, 'rezos': 0]
+                        ^
+SyntaxError: invalid syntax

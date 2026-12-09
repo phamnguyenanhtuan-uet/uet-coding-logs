@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6w2rmape\main.py", line 9, in <module>
+    result[key].append[value]
+    ~~~~~~~~~~~~~~~~~~^^^^^^^
+TypeError: 'builtin_function_or_method' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6tb65tge\main.py", line 9, in <module>
+    result[key].append[value]
+    ~~~~~~~~~~~~~~~~~~^^^^^^^
+TypeError: 'builtin_function_or_method' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sqg5i7bl\main.py", line 9, in <module>
+    result[key].append[value]
+    ~~~~~~~~~~~~~~~~~~^^^^^^^
+TypeError: 'builtin_function_or_method' object is not subscriptable

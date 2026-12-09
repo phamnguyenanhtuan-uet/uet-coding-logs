@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i0odqx2r\main.py", line 11, in <module>
+    print(sort(pairs))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ulyazti_\main.py", line 11, in <module>
+    print(sort(pairs))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2zay5643\main.py", line 11, in <module>
+    print(sort(pairs))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7mfctki4\main.py", line 11, in <module>
+    print(sort(pairs))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-olqa8acv\main.py", line 11, in <module>
+    print(sort(pairs))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?

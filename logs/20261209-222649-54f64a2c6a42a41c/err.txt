@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6_9nkv4r\main.py", line 8
+    count['rezos'] + 1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-awt3u6o4\main.py", line 8
+    count['rezos'] + 1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hc64mwd5\main.py", line 8
+    count['rezos'] + 1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6dc1g99p\main.py", line 8
+    count['rezos'] + 1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q9kfiyny\main.py", line 8
+    count['rezos'] + 1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 7

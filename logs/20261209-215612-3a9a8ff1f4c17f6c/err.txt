@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fig_d987\main.py", line 5, in <module>
+    key, value = pairs.split()
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-euox9a29\main.py", line 5, in <module>
+    key, value = pairs.split()
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hdofs_mg\main.py", line 5, in <module>
+    key, value = pairs.split()
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a__z8hyk\main.py", line 5, in <module>
+    key, value = pairs.split()
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x4cczgk6\main.py", line 5, in <module>
+    key, value = pairs.split()
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

@@ -1,0 +1,80 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iqq_dq1v\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iqq_dq1v\main.py", line 5, in read_dict
+    d[key] = int(value)
+             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fbdralie\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fbdralie\main.py", line 5, in read_dict
+    d[key] = int(value)
+             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8j9m987a\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8j9m987a\main.py", line 4, in read_dict
+    key, value = pair.split(":")
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7nlvd5hp\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7nlvd5hp\main.py", line 5, in read_dict
+    d[key] = int(value)
+             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d9ruyqkn\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d9ruyqkn\main.py", line 5, in read_dict
+    d[key] = int(value)
+             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-18ooyhpr\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-18ooyhpr\main.py", line 5, in read_dict
+    d[key] = int(value)
+             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4mictml5\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4mictml5\main.py", line 5, in read_dict
+    d[key] = int(value)
+             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4lqeqeuw\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4lqeqeuw\main.py", line 4, in read_dict
+    key, value = pair.split(":")
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ah32whfa\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ah32whfa\main.py", line 5, in read_dict
+    d[key] = int(value)
+             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6opui32t\main.py", line 8, in <module>
+    d1 = read_dict()
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6opui32t\main.py", line 5, in read_dict
+    d[key] = int(value)
+             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: ''

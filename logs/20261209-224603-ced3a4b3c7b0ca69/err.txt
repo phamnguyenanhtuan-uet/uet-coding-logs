@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5e047n9u\main.py", line 1, in <module>
+    dic1 = dict(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: "{'a':"
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rny0n7mp\main.py", line 1, in <module>
+    dic1 = dict(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: "{'a':"
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-67lltq1m\main.py", line 1, in <module>
+    dic1 = dict(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: '{}'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cudjyjdk\main.py", line 1, in <module>
+    dic1 = dict(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: "{'x':"
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hibuyyam\main.py", line 1, in <module>
+    dic1 = dict(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: "{'k':"

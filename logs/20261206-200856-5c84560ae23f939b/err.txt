@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h56p19ph\main.py", line 8, in <module>
+    if result not in results:
+       ^^^^^^
+NameError: name 'result' is not defined. Did you mean: 'results'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rv0r8_93\main.py", line 8, in <module>
+    if result not in results:
+       ^^^^^^
+NameError: name 'result' is not defined. Did you mean: 'results'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6btss4ma\main.py", line 8, in <module>
+    if result not in results:
+       ^^^^^^
+NameError: name 'result' is not defined. Did you mean: 'results'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ocu6zqpx\main.py", line 8, in <module>
+    if result not in results:
+       ^^^^^^
+NameError: name 'result' is not defined. Did you mean: 'results'?

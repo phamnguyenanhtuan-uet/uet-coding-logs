@@ -1,0 +1,29 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-heg_fiha\main.py", line 2, in <module>
+    print(n[0], n[-1], n,reversed())
+                         ~~~~~~~~^^
+TypeError: reversed expected 1 argument, got 0
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cu1ilqqh\main.py", line 2, in <module>
+    print(n[0], n[-1], n,reversed())
+                         ~~~~~~~~^^
+TypeError: reversed expected 1 argument, got 0
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v7umrf6b\main.py", line 2, in <module>
+    print(n[0], n[-1], n,reversed())
+                         ~~~~~~~~^^
+TypeError: reversed expected 1 argument, got 0
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iew1dx2c\main.py", line 2, in <module>
+    print(n[0], n[-1], n,reversed())
+                         ~~~~~~~~^^
+TypeError: reversed expected 1 argument, got 0
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p68aggjm\main.py", line 1, in <module>
+    n = tuple(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: 'a'
