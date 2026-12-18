@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4rnm6dcx\main.py", line 3, in <module>
+    remove = len(s) - k
+                 ^
+NameError: name 's' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jorqotkf\main.py", line 3, in <module>
+    remove = len(s) - k
+                 ^
+NameError: name 's' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ohdrh45o\main.py", line 3, in <module>
+    remove = len(s) - k
+                 ^
+NameError: name 's' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-trhfjq3d\main.py", line 3, in <module>
+    remove = len(s) - k
+                 ^
+NameError: name 's' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x_j5absr\main.py", line 3, in <module>
+    remove = len(s) - k
+                 ^
+NameError: name 's' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hw9l2k1j\main.py", line 3, in <module>
+    remove = len(s) - k
+                 ^
+NameError: name 's' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lzwx0a62\main.py", line 3, in <module>
+    remove = len(s) - k
+                 ^
+NameError: name 's' is not defined

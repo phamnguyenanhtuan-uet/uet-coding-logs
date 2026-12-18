@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9cyhcsa8\main.py", line 1
+    a1, b1, c1, a2, b2, a3 = map(int, input(0.split()))
+                                             ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-59_cixnc\main.py", line 1
+    a1, b1, c1, a2, b2, a3 = map(int, input(0.split()))
+                                             ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bwbh2r8a\main.py", line 1
+    a1, b1, c1, a2, b2, a3 = map(int, input(0.split()))
+                                             ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-94fa6k2p\main.py", line 1
+    a1, b1, c1, a2, b2, a3 = map(int, input(0.split()))
+                                             ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-f3dkamp6\main.py", line 1
+    a1, b1, c1, a2, b2, a3 = map(int, input(0.split()))
+                                             ^
+SyntaxError: invalid decimal literal

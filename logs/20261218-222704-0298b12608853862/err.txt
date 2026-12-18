@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-grimoyu8\main.py", line 22, in <module>
+    print(min_interval(intervals, queries))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-grimoyu8\main.py", line 5, in min_interval
+    interals.sort()
+    ^^^^^^^^
+NameError: name 'interals' is not defined. Did you mean: 'intervals'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r5br7oh6\main.py", line 22, in <module>
+    print(min_interval(intervals, queries))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r5br7oh6\main.py", line 5, in min_interval
+    interals.sort()
+    ^^^^^^^^
+NameError: name 'interals' is not defined. Did you mean: 'intervals'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j_2w3xcn\main.py", line 22, in <module>
+    print(min_interval(intervals, queries))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j_2w3xcn\main.py", line 5, in min_interval
+    interals.sort()
+    ^^^^^^^^
+NameError: name 'interals' is not defined. Did you mean: 'intervals'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b_2x5we0\main.py", line 22, in <module>
+    print(min_interval(intervals, queries))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b_2x5we0\main.py", line 5, in min_interval
+    interals.sort()
+    ^^^^^^^^
+NameError: name 'interals' is not defined. Did you mean: 'intervals'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i5qzpiny\main.py", line 22, in <module>
+    print(min_interval(intervals, queries))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i5qzpiny\main.py", line 5, in min_interval
+    interals.sort()
+    ^^^^^^^^
+NameError: name 'interals' is not defined. Did you mean: 'intervals'?

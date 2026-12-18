@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d7p6d02m\main.py", line 7
+    higher_av_score.append(name):
+                                ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tn2xbl08\main.py", line 7
+    higher_av_score.append(name):
+                                ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r203jkzw\main.py", line 7
+    higher_av_score.append(name):
+                                ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b9k79jxl\main.py", line 7
+    higher_av_score.append(name):
+                                ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w4vdh2wl\main.py", line 7
+    higher_av_score.append(name):
+                                ^
+SyntaxError: invalid syntax

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o2yxs22l\main.py", line 5
+    draw_arry(arr, j, j + )
+                          ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6b7nnr9l\main.py", line 5
+    draw_arry(arr, j, j + )
+                          ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iczxm7m3\main.py", line 5
+    draw_arry(arr, j, j + )
+                          ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m9cozgbk\main.py", line 5
+    draw_arry(arr, j, j + )
+                          ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zwsnvmlo\main.py", line 5
+    draw_arry(arr, j, j + )
+                          ^
+SyntaxError: invalid syntax

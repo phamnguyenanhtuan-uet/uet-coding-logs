@@ -1,0 +1,9 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gj8zmb5c\main.py", line 9, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gj8zmb5c\main.py", line 3, in process_scores
+    average = sum(score for name, score in data) / len(data)
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+ZeroDivisionError: division by zero

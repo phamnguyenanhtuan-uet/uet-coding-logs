@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lb8cdqob\main.py", line 5
+    name, score = pairs.split():
+                               ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cqwkz_m6\main.py", line 5
+    name, score = pairs.split():
+                               ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m_ff9_ld\main.py", line 5
+    name, score = pairs.split():
+                               ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n6sp0_mw\main.py", line 5
+    name, score = pairs.split():
+                               ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m8a0l1jf\main.py", line 5
+    name, score = pairs.split():
+                               ^
+SyntaxError: invalid syntax

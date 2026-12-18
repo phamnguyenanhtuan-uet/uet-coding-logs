@@ -1,0 +1,1 @@
+D = dict(input().split())

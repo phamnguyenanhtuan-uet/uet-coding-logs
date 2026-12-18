@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u2fhq73m\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u2fhq73m\main.py", line 4, in process_scores
+    if name[score] > average:
+       ~~~~^^^^^^^
+IndexError: string index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0tcu5zkq\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0tcu5zkq\main.py", line 4, in process_scores
+    if name[score] > average:
+       ~~~~^^^^^^^
+IndexError: string index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vemzwm9x\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vemzwm9x\main.py", line 4, in process_scores
+    if name[score] > average:
+       ~~~~^^^^^^^
+IndexError: string index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bknhwc66\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bknhwc66\main.py", line 4, in process_scores
+    if name[score] > average:
+       ~~~~^^^^^^^
+TypeError: string indices must be integers, not 'float'

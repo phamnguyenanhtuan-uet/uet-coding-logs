@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_s12o83o\main.py", line 4, in <module>
+    words = re.findall(r"[A-Za-z0-9]+", text)
+                                        ^^^^
+NameError: name 'text' is not defined. Did you mean: 'next'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e2xrzu4f\main.py", line 4, in <module>
+    words = re.findall(r"[A-Za-z0-9]+", text)
+                                        ^^^^
+NameError: name 'text' is not defined. Did you mean: 'next'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qyw3op0s\main.py", line 4, in <module>
+    words = re.findall(r"[A-Za-z0-9]+", text)
+                                        ^^^^
+NameError: name 'text' is not defined. Did you mean: 'next'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cgz7swpa\main.py", line 4, in <module>
+    words = re.findall(r"[A-Za-z0-9]+", text)
+                                        ^^^^
+NameError: name 'text' is not defined. Did you mean: 'next'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b0u3xwvo\main.py", line 4, in <module>
+    words = re.findall(r"[A-Za-z0-9]+", text)
+                                        ^^^^
+NameError: name 'text' is not defined. Did you mean: 'next'?

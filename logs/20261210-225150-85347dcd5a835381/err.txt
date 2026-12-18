@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nnw0m9pf\main.py", line 11
+    print(tuple(tup_chan,) 
+          ^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lner16ot\main.py", line 11
+    print(tuple(tup_chan,) 
+          ^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_njdj9b3\main.py", line 11
+    print(tuple(tup_chan,) 
+          ^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_jmdu1ih\main.py", line 11
+    print(tuple(tup_chan,) 
+          ^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jpsbcvp4\main.py", line 11
+    print(tuple(tup_chan,) 
+          ^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

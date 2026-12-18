@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i7ambo65\main.py", line 18, in <module>
+    print(min_interval([1, 4], [2, 4], [3, 6], [4, 4], [2, 3, 4, 5]))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: min_interval() takes 2 positional arguments but 5 were given
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ha3stous\main.py", line 18, in <module>
+    print(min_interval([1, 4], [2, 4], [3, 6], [4, 4], [2, 3, 4, 5]))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: min_interval() takes 2 positional arguments but 5 were given
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6sttu2io\main.py", line 18, in <module>
+    print(min_interval([1, 4], [2, 4], [3, 6], [4, 4], [2, 3, 4, 5]))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: min_interval() takes 2 positional arguments but 5 were given
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ukg4fzoe\main.py", line 18, in <module>
+    print(min_interval([1, 4], [2, 4], [3, 6], [4, 4], [2, 3, 4, 5]))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: min_interval() takes 2 positional arguments but 5 were given
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p0kv16d9\main.py", line 18, in <module>
+    print(min_interval([1, 4], [2, 4], [3, 6], [4, 4], [2, 3, 4, 5]))
+          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: min_interval() takes 2 positional arguments but 5 were given

@@ -1,0 +1,66 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w7ti3mqc\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cvg1kdze\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sexp3978\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k4055nt_\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fu720yjt\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uyj7xb8w\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t8sfntbn\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ac8_o09x\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g952n5b3\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rjh3wice\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jl5erd_j\main.py", line 5, in <module>
+    if a[i] not in result:
+       ~^^^
+TypeError: 'map' object is not subscriptable

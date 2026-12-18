@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lgq8pj80\main.py", line 3, in <module>
+    print(num1 & num2)
+          ~~~~~^~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a0fjbcyn\main.py", line 3, in <module>
+    print(num1 & num2)
+          ~~~~~^~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8aprynbi\main.py", line 3, in <module>
+    print(num1 & num2)
+          ~~~~~^~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wgbac72a\main.py", line 3, in <module>
+    print(num1 & num2)
+          ~~~~~^~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2xc6nlp0\main.py", line 2, in <module>
+    num2 = list(map(int,input().split()))
+                        ~~~~~^^
+EOFError: EOF when reading a line

@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-29or_ell\main.py", line 14
+    return previous1
+    ^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6311jp0c\main.py", line 14
+    return previous1
+    ^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xugh_d5s\main.py", line 14
+    return previous1
+    ^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ojlr7z59\main.py", line 14
+    return previous1
+    ^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9g7vti7a\main.py", line 14
+    return previous1
+    ^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6_ecb6xo\main.py", line 14
+    return previous1
+    ^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xnya7iq6\main.py", line 14
+    return previous1
+    ^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function

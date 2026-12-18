@@ -1,0 +1,29 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-19fftqvi\main.py", line 2, in <module>
+    if len(n) != 1:
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i73zjynv\main.py", line 2, in <module>
+    if len(n) != 1:
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nlhhv38w\main.py", line 2, in <module>
+    if len(n) != 1:
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-os4u_hh_\main.py", line 2, in <module>
+    if len(n) != 1:
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-du6f7xz7\main.py", line 1, in <module>
+    n = int(input())
+ValueError: invalid literal for int() with base 10: '79 38 50 89 14 -27 -85 85 -57 -77 -6 74 37 -23 16 24 -27 44 68 -27 83 -28 49 71 -46 -13 -98 -1 -29 50 -26 46 29 -91 84 -84 -8 -60 -35 77 -29 -78 -72 -90 61 37 85 -35 77 -16 -4 2 -72 -55 -87 31 71 75 

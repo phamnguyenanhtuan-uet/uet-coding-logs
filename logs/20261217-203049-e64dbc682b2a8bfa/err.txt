@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bsaiyh2k\main.py", line 2
+    inport ast
+    ^^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xx4t_b7k\main.py", line 2
+    inport ast
+    ^^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vjdl4t44\main.py", line 2
+    inport ast
+    ^^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pyaq9bj5\main.py", line 2
+    inport ast
+    ^^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-255gynqv\main.py", line 2
+    inport ast
+    ^^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?

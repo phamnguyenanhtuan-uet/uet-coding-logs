@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ypcmg9fa\main.py", line 12, in <module>
+    print(buble_sort(nums))
+          ~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ypcmg9fa\main.py", line 7, in buble_sort
+    num[j], nums[j + 1] = nums[j + 1], nums[j]
+    ^^^
+NameError: name 'num' is not defined. Did you mean: 'nums'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pr11lbvx\main.py", line 12, in <module>
+    print(buble_sort(nums))
+          ~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pr11lbvx\main.py", line 7, in buble_sort
+    num[j], nums[j + 1] = nums[j + 1], nums[j]
+    ^^^
+NameError: name 'num' is not defined. Did you mean: 'nums'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gnjv6v04\main.py", line 12, in <module>
+    print(buble_sort(nums))
+          ~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gnjv6v04\main.py", line 7, in buble_sort
+    num[j], nums[j + 1] = nums[j + 1], nums[j]
+    ^^^
+NameError: name 'num' is not defined. Did you mean: 'nums'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r262b38f\main.py", line 12, in <module>
+    print(buble_sort(nums))
+          ~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r262b38f\main.py", line 7, in buble_sort
+    num[j], nums[j + 1] = nums[j + 1], nums[j]
+    ^^^
+NameError: name 'num' is not defined. Did you mean: 'nums'?

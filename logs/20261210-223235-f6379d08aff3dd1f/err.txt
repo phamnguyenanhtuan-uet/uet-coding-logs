@@ -1,0 +1,26 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qyb1ixmq\main.py", line 1, in <module>
+    data = list(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: 'apple'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7a_hx_gd\main.py", line 1, in <module>
+    data = list(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: 'a'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rctkj0ji\main.py", line 1, in <module>
+    data = list(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: 'cat'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9cdt_mmi\main.py", line 1, in <module>
+    data = list(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: 'x'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8pv310e5\main.py", line 5, in <module>
+    result.append(key)
+    ^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'

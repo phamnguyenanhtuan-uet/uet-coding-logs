@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_by8xojx\main.py", line 10, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_by8xojx\main.py", line 5, in bubble_sort
+    draw_array(arr, j, j + 1)
+    ^^^^^^^^^^
+NameError: name 'draw_array' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zq7qrlou\main.py", line 10, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zq7qrlou\main.py", line 5, in bubble_sort
+    draw_array(arr, j, j + 1)
+    ^^^^^^^^^^
+NameError: name 'draw_array' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-er53hged\main.py", line 10, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-er53hged\main.py", line 5, in bubble_sort
+    draw_array(arr, j, j + 1)
+    ^^^^^^^^^^
+NameError: name 'draw_array' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i033y2em\main.py", line 10, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i033y2em\main.py", line 5, in bubble_sort
+    draw_array(arr, j, j + 1)
+    ^^^^^^^^^^
+NameError: name 'draw_array' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fyma8qwb\main.py", line 10, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fyma8qwb\main.py", line 5, in bubble_sort
+    draw_array(arr, j, j + 1)
+    ^^^^^^^^^^
+NameError: name 'draw_array' is not defined

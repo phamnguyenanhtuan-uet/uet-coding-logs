@@ -1,0 +1,12 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nhbd4lov\main.py", line 4, in <module>
+    if num[i] > num[i-1] and num[i] > num[i+1]:
+                                      ~~~^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ouyw_gy1\main.py", line 4, in <module>
+    if num[i] > num[i-1] and num[i] > num[i+1]:
+                                      ~~~^^^^^
+IndexError: list index out of range

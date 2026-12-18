@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wjoypa68\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wjoypa68\main.py", line 4, in process_scores
+    for name, score in data():
+                       ~~~~^^
+TypeError: 'list' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ger6o_eh\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ger6o_eh\main.py", line 4, in process_scores
+    for name, score in data():
+                       ~~~~^^
+TypeError: 'list' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mnmbe5nj\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mnmbe5nj\main.py", line 4, in process_scores
+    for name, score in data():
+                       ~~~~^^
+TypeError: 'list' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jlodc6ts\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jlodc6ts\main.py", line 4, in process_scores
+    for name, score in data():
+                       ~~~~^^
+TypeError: 'list' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x_f63dkk\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x_f63dkk\main.py", line 4, in process_scores
+    for name, score in data():
+                       ~~~~^^
+TypeError: 'list' object is not callable

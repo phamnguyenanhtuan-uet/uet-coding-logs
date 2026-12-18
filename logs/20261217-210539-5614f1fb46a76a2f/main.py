@@ -1,0 +1,1 @@
+n = map(int, input(0.split()))

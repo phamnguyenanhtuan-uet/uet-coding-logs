@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6gk5qs3j\main.py", line 15, in <module>
+    value, count = appear_most(arr)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6gk5qs3j\main.py", line 11, in appear_most
+    best_value = x
+                 ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0ixjxv_g\main.py", line 15, in <module>
+    value, count = appear_most(arr)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0ixjxv_g\main.py", line 11, in appear_most
+    best_value = x
+                 ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jj4i4zcc\main.py", line 15, in <module>
+    value, count = appear_most(arr)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jj4i4zcc\main.py", line 11, in appear_most
+    best_value = x
+                 ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d7gwprkw\main.py", line 15, in <module>
+    value, count = appear_most(arr)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d7gwprkw\main.py", line 11, in appear_most
+    best_value = x
+                 ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n6pckr33\main.py", line 15, in <module>
+    value, count = appear_most(arr)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n6pckr33\main.py", line 11, in appear_most
+    best_value = x
+                 ^
+NameError: name 'x' is not defined
