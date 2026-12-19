@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3qvqcpx_\main.py", line 19, in <module>
+    output = " ".join(result)
+TypeError: sequence item 0: expected str instance, list found
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xvi01sx4\main.py", line 19, in <module>
+    output = " ".join(result)
+TypeError: sequence item 0: expected str instance, list found
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_i0okp6p\main.py", line 19, in <module>
+    output = " ".join(result)
+TypeError: sequence item 0: expected str instance, list found
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u21q__vv\main.py", line 19, in <module>
+    output = " ".join(result)
+TypeError: sequence item 0: expected str instance, list found
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fgp_32jp\main.py", line 19, in <module>
+    output = " ".join(result)
+TypeError: sequence item 0: expected str instance, list found

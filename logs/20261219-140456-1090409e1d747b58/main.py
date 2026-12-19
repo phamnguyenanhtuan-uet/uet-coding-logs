@@ -1,0 +1,1 @@
+phuong_an = input().split()

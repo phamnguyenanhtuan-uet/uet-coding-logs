@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ajnn2lsx\main.py", line 23, in <module>
+    print(majority_element(arr))
+          ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ajnn2lsx\main.py", line 9, in majority_element
+    candidate = x
+                ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-693862j8\main.py", line 23, in <module>
+    print(majority_element(arr))
+          ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-693862j8\main.py", line 9, in majority_element
+    candidate = x
+                ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nt4ny8d_\main.py", line 23, in <module>
+    print(majority_element(arr))
+          ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nt4ny8d_\main.py", line 9, in majority_element
+    candidate = x
+                ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dvd2csd7\main.py", line 23, in <module>
+    print(majority_element(arr))
+          ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dvd2csd7\main.py", line 9, in majority_element
+    candidate = x
+                ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5ezpcs3x\main.py", line 23, in <module>
+    print(majority_element(arr))
+          ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5ezpcs3x\main.py", line 9, in majority_element
+    candidate = x
+                ^
+NameError: name 'x' is not defined
