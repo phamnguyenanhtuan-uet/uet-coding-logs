@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iprcyg6_\main.py", line 7, in <module>
+    if len(i) > len(j):
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1vdc310z\main.py", line 7, in <module>
+    if len(i) > len(j):
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nu0o_u52\main.py", line 7, in <module>
+    if len(i) > len(j):
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-595qpa7_\main.py", line 7, in <module>
+    if len(i) > len(j):
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-as4mo7u3\main.py", line 7, in <module>
+    if len(i) > len(j):
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k97b87lg\main.py", line 7, in <module>
+    if len(i) > len(j):
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-33w6z4_9\main.py", line 7, in <module>
+    if len(i) > len(j):
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-eesjyomu\main.py", line 7, in <module>
+    if len(i) > len(j):
+       ~~~^^^
+TypeError: object of type 'int' has no len()
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pb9dfaab\main.py", line 7, in <module>
+    if len(i) > len(j):
+       ~~~^^^
+TypeError: object of type 'int' has no len()

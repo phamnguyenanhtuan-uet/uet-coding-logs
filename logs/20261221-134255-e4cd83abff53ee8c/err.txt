@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z3npwp0n\main.py", line 2
+    print(a+b/n a-b, a*b, a//b, a%b,round(a/b, 2))
+                ^
+SyntaxError: invalid syntax. Did you mean 'and'?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6bfo_ijd\main.py", line 2
+    print(a+b/n a-b, a*b, a//b, a%b,round(a/b, 2))
+                ^
+SyntaxError: invalid syntax. Did you mean 'and'?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-txy24071\main.py", line 2
+    print(a+b/n a-b, a*b, a//b, a%b,round(a/b, 2))
+                ^
+SyntaxError: invalid syntax. Did you mean 'and'?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k6mrje8a\main.py", line 2
+    print(a+b/n a-b, a*b, a//b, a%b,round(a/b, 2))
+                ^
+SyntaxError: invalid syntax. Did you mean 'and'?

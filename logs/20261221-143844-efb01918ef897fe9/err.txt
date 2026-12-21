@@ -1,0 +1,6 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dyrbce_a\main.py", line 5, in <module>
+    print(tap[1])
+          ~~~^^^
+IndexError: list index out of range

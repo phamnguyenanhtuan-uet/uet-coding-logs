@@ -1,2 +1,0 @@
-data = input().split()
-result = ()

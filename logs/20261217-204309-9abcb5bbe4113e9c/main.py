@@ -1,1 +1,0 @@
-kitu = input().split()

@@ -1,0 +1,48 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jz__pavb\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_upqqr22\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dsvyxrw_\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cqjgj_h9\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pmks3d5d\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y2j4hz4r\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1nmp67nb\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q39aoevz\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p76ooqr0\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1xfn0lnb\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #11 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g3uo3o1l\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2
+=== #12 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-s1iyif0c\main.py", line 3
+    
+IndentationError: expected an indented block after 'for' statement on line 2

@@ -1,1 +1,0 @@
-ds = lít(map(int, input().split()))

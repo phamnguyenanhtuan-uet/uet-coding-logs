@@ -1,1 +1,0 @@
-character = input().split()

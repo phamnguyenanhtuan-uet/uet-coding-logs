@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t0t5z89c\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pmd6bk2h\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4sywtoqh\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w51gt2tw\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b7nq_b14\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1yq_zb03\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yr_kiz4e\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6rvt1ez1\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7i3dysbv\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7h2idx1y\main.py", line 3, in <module>
+    result[sentence] = []
+    ~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not list

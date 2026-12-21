@@ -1,1 +1,0 @@
-n = tuple(map(int, input().split()))

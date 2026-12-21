@@ -1,1 +1,0 @@
-dic1 = dict(map(int, input().split()))

@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fqvva74g\main.py", line 7, in <module>
+    print(round(a,b, 2))
+          ~~~~~^^^^^^^^
+TypeError: round() takes at most 2 arguments (3 given)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2zt0a9am\main.py", line 7, in <module>
+    print(round(a,b, 2))
+          ~~~~~^^^^^^^^
+TypeError: round() takes at most 2 arguments (3 given)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-l7r4rm9v\main.py", line 7, in <module>
+    print(round(a,b, 2))
+          ~~~~~^^^^^^^^
+TypeError: round() takes at most 2 arguments (3 given)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-c7zc6pbc\main.py", line 7, in <module>
+    print(round(a,b, 2))
+          ~~~~~^^^^^^^^
+TypeError: round() takes at most 2 arguments (3 given)

@@ -1,1 +1,0 @@
-arr = map(int, input().spplit())
